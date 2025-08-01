@@ -37,5 +37,5 @@ Salut ! Moi c’est Sparr0day (a.k.a. le Captain)
 
 > 🎙️ *"Le problème n'est pas le problème ; le problème est ton attitude avec le problème."*
 > — Captain Jack Sparrow
-> Bienvenue à bord.
+Bienvenue à bord.
 
